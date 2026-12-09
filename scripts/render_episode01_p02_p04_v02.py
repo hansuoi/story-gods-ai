@@ -5,7 +5,7 @@ The old paper-flat technical diagrams remain preserved in v01; these v02
 candidates are NOT automatically accepted for publication.
 """
 from __future__ import annotations
-import base64,json
+import json
 from hashlib import sha256
 from PIL import Image,ImageDraw,ImageFont,ImageOps
 import render_episode01_p01_p04 as old
@@ -119,8 +119,7 @@ def main():
         sheet.paste(reduced,(x,y+40))
     proof=BASE/'review_p01_p04_v02.jpg'
     sheet.save(proof,quality=90,subsampling=0,optimize=True)
-    (BASE/'review_p01_p04_v02.jpg.base64').write_text(
-        base64.b64encode(proof.read_bytes()).decode('ascii')+'\n',encoding='ascii')
+
 
 if __name__=='__main__':
     main()

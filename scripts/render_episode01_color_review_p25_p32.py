@@ -2,11 +2,9 @@
 """Make inspectable P25-P32 contact sheets using the actual saved color pages.
 
 Image QA aid only. Renders P25–P28, P29–P32 and a combined 8-page overview;
-adds base64 text copies for connector-based visual inspection. It does not alter
-the manga page PNGs or claim they are finished artwork.
+uses the saved manga page PNGs without modifying them or claim they are finished artwork.
 """
 from __future__ import annotations
-import base64
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -44,7 +42,6 @@ def sheet(start: int, end: int, filename: str) -> None:
     canvas.save(destination, "JPEG", quality=88, subsampling=0, optimize=True)
     binary = destination.read_bytes()
     assert Image.open(destination).size == canvas.size
-    (BASE / (filename + ".base64")).write_text(base64.b64encode(binary).decode("ascii") + "\n", encoding="ascii")
     print(f"{filename}: {len(binary)} bytes, sha256={sha256(binary).hexdigest()}; {start}-{end}")
 
 def main() -> None:

@@ -2,7 +2,7 @@
 """Render P01–P04 actual PNGs as a 2x2 manga contact sheet for human QA."""
 from pathlib import Path
 from hashlib import sha256
-import base64, json
+import json
 from PIL import Image, ImageDraw, ImageFont
 ROOT=Path(__file__).resolve().parents[1]
 BASE=ROOT/'docs/art/episode-01/finish/color-candidates'
@@ -23,6 +23,5 @@ def main():
         draw.text((x,y),f'P{i:02d} color candidate',font=font,fill='#25313b')
         sheet.paste(small,(x,y+40))
     dest=BASE/'review_p01_p04.jpg';sheet.save(dest,quality=91,subsampling=0,optimize=True)
-    (BASE/'review_p01_p04.jpg.base64').write_text(base64.b64encode(dest.read_bytes()).decode('ascii')+'\n',encoding='ascii')
     print(dest.name,len(dest.read_bytes()),sha256(dest.read_bytes()).hexdigest())
 if __name__=='__main__':main()

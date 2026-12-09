@@ -8,7 +8,7 @@ color revision workflow.
 from pathlib import Path
 from hashlib import sha256
 from PIL import Image, ImageDraw, ImageFont
-import json, base64
+import json
 
 ROOT=Path(__file__).resolve().parents[1]
 BASE=ROOT/'docs/art/episode-01/finish/color-candidates'
@@ -36,7 +36,6 @@ def main():
         out=BASE/f'review_p{a:02d}_p{b:02d}.jpg'
         contact.save(out,quality=90,optimize=True,subsampling=0)
         data=out.read_bytes()
-        (BASE/(out.name+'.base64')).write_text(base64.b64encode(data).decode('ascii')+'\n',encoding='ascii')
         print(out.name,len(data),sha256(data).hexdigest())
 
 if __name__=='__main__':main()
