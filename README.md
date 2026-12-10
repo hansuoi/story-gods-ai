@@ -22,7 +22,7 @@
 | ページ設計 | [第1話](docs/name/episode-01.md) / [第2話](docs/name/episode-02.md) / [第3話](docs/name/episode-03.md) / [第4話](docs/name/episode-04.md) |
 | 作画・通読 | [第1話のカラー原稿候補を読む (32ページ)](docs/art/episode-01/finish/color-candidates/README.md) / [制作結果と未解決の問題](docs/review/episode-01-art-process.md) |
 
-第1話には全32ページのカラー原稿候補がある。完成原稿としての正式採用は0ページ。第2–4話はページ設計まで、第5–18話は脚本までを掲載している。
+新手順の[第1話P01試行原稿](docs/art/episode-01/trials/p01-pattern-b/p01.jpg)は、コマ間で扉と通路の配置が変わったため採用保留。旧手順では第1話の全32ページのカラー原稿候補がある。完成原稿としての正式採用は0ページ。第2–4話はページ設計まで、第5–18話は脚本までを掲載している。
 
 ## 原作
 

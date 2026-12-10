@@ -1,0 +1,23 @@
+{
+  "page": "P01",
+  "pattern": "B",
+  "shared_prompt": "One individual finished panel from a Japanese seinen mystery manga, singular illustration with no panels within it and no white borders. Fine controlled pen-and-ink contours, restrained crosshatching, subdued opaque print colours, deep blue-grey storm, ivory highlights, burnt orange accents, natural human anatomy and physically believable perspective. No letters, no watermark, no words, no text or balloons. ",
+  "panels": [
+    {
+      "image": "panel-1.jpg",
+      "prompt": "Landscape horizontal single wide cinematic panel, aspect ratio 1.7:1. Establishing shot from the top of a flight of stairs looking down into a flooded Japanese pedestrian underpass at evening in a torrential rain. At the foot, at the far wall, one adult Japanese rescue worker in a muted burnt-orange hooded rain jacket and white hard hat, black rescue gloves, strains PULLING THE HANDLE on an almost completely CLOSED rectangular single-leaf grey steel door, shoulders braced, clearly silhouette and handle readable. Water reaches his thighs. Inflow down steps, dark tide mark on tiled walls. The rescuer and shut door should fill the middle third of the image, left half of the image contains face in profile if visible, leave some open headroom above the scene and an area for an editorial speech balloon on upper right. Nobody else visible on this side. Door externally flat with small metal lever handle on right edge. No evacuee, no boy visible, no male hero, no railway platform."
+    },
+    {
+      "image": "panel-2.jpg",
+      "prompt": "Portrait single panel, aspect 3:4. Extreme close-up: a heavy grey steel pedestrian-underpass door still jammed almost closed against its frame, black VERTICAL THREE-CENTIMETRE CRACK on the RIGHT. A frightened CHILD on the far side reaches ONE small pale BARE hand with five slim fingers THROUGH the crack pointing LEFT. From the LEFT foreground an adult rescuer in burnt orange rain shell reaches a large black rubber-gloved hand pointing RIGHT. Horizontal composition inside a portrait frame, clear four-centimetre gap of empty dark space between the nearest fingertips, each hand unmistakably attached to its own wrist. Both hands centred vertically, visible from wrist to fingertips, distinct pale skin vs black glove. Water drops from fingertips, cold grey steel. Grey metal and blurred light in top 20% for later text. No faces visible. Do not show the child or rescuer body. No contact."
+    },
+    {
+      "image": "panel-3.jpg",
+      "prompt": "Portrait single panel, aspect 3:4. Very low waterline at flooded entrance to pedestrian underpass during heavy rain. One adult man dressed in black business trousers walks DOWN ONE STEP into shallow stormwater. His lead polished black leather lace-up Oxford dress shoe makes its first splash on the flat flooded landing, detailed narrow low heel and laces. A civilian dress shoe, distinct from a rubber boot. Closest shoe in lower middle facing AWAY from viewer towards door; shin and trouser hem visible, crop BELOW KNEES. Sliver of orange rescue jacket out of focus in far background only, rain-striped slate-blue concrete and grey door. Keep headroom uncluttered for lettering. No other main legs or people, no faces, no candy, no magical effects."
+    }
+  ],
+  "composition": {
+    "font": "YuGothB.ttc",
+    "command": "python compose.py C:/Windows/Fonts/YuGothB.ttc"
+  }
+}
